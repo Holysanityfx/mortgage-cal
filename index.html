@@ -1,0 +1,90 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/style.css">
+ </head>
+ <body>
+  <div class="container-card flex-box">
+    <div class="left-card">
+      <div class="header flex-box">
+         <h3>Mortgage Calculator</h3>
+      <button id="clear-btn">Clear All</button>
+      </div>
+      <form>
+        <div class="input-one">
+          <label for="amount">Mortgage Amount</label>
+          <div class="border flex-box">
+             <input type="number" id="amount">
+          <span class="notation">$</span>
+          </div>
+          <span class="error" id="erroramount"> This field is required</span>
+        </div>
+         <div class="flex-box input-two">
+          <div>
+          <label for="term">Mortgage Term</label>
+           <div class="border flex-box">
+            <input type="number" id="term">
+          <span class="notation" id="year">years</span>
+           </div>
+           <span class="error" id="errorterm"> This field is required</span>
+        </div>
+         <div class="input-three">
+          <label for="interestrate">Interest Rate</label>
+          <div class="border flex-box">
+            <input type="number" id="interestrate">
+          <span class="notation">%</span>
+          </div>
+          <span class="error" id="errorinterest"> This field is required</span>
+        </div>
+         </div>
+         <div>
+
+          <div>Mortgage Type</div> 
+          <div class="repayment">
+             <input type="radio" name="type" id="radiobtn" value="repayment">
+          <label for="">Repayment</label>
+          </div>
+
+           <div class="only">
+            <input type="radio" name="type" id="interestonly" value="interest">
+          <label for="">Interest Only</label>
+           </div>
+           <span class="error" id="errortype"> This field is required</span>
+        </div>
+      </form>
+      <button class="flex-box" id="cal">
+        <img src="/assets/images/icon-calculator.svg" alt="icon-calculator">
+        <p>Calculate Repayments</p>
+      </button>
+
+    </div>
+
+    <div class="right-card">
+      <div class="flex-box result" id="right">
+         <img src="/assets/images/illustration-empty.svg" alt="illustration-empty">
+      <h3>Results shown here</h3>
+      <p>Complete the form and click "Calculate Repayments" to see what your monthly Repayments would be. </p>
+      </div>
+      <div class="calculation-container" id="calculation-container">
+       <div class="top-text">
+        <h3>Your Result</h3>
+        <p>Your results are shown based on the information you provided. To adjust the result, edit the form and click "calculate repayments" again.</p>
+       </div> 
+       <div class="main-calculations" id="main-calculations">
+        <div>
+        <p>Your monthly repayments</p>
+        <h1 id="monthly-pay"></h1>
+        </div>
+        <div class="down">
+          <p>Total you'll repay over the term </p>
+          <h1 id="total"></h1>
+        </div>
+       </div>
+      </div>
+  </div>
+  <script src="index.js"></script> 
+ </body>
+ </html>
